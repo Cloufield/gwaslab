@@ -7,6 +7,9 @@
 ![badge_pip](https://img.shields.io/pypi/dm/gwaslab)
 ![badge_commit_m](https://img.shields.io/github/commit-activity/m/Cloufield/gwaslab)
 
+> [!NOTE]
+> **GWASLab v5** is [gwaslab-agent](https://github.com/Cloufield/gwaslab-agent), made for AI agents (Claude Code, Codex, DeepSeek Harness): give your agent the link to set it up. This repository stays GWASLab 4.x.
+
 * A handy Python-based toolkit for handling GWAS summary statistics (sumstats).
 * Each process is modularized and can be customized to your needs.
 * Sumstats-specific manipulations are designed as methods of a Python object, `gwaslab.Sumstats`.
